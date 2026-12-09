@@ -1,30 +1,30 @@
 {
-  "lastUpdated": "2026-12-08T16:09:10.931863",
+  "lastUpdated": "2026-12-09T18:38:00.470469",
   "mtd": {
-    "total": 10468.24,
-    "b2b": 9346.0,
-    "b2c": 1122.24,
-    "b2bOrders": 7,
-    "b2cOrders": 16,
-    "prevTotal": 49955.56,
-    "prevB2B": 47267.44,
-    "prevB2C": 2688.12
+    "total": 16212.48,
+    "b2b": 14566.0,
+    "b2c": 1646.48,
+    "b2bOrders": 10,
+    "b2cOrders": 24,
+    "prevTotal": 52148.98,
+    "prevB2B": 49017.44,
+    "prevB2C": 3131.54
   },
   "ytd": {
-    "total": 1713548.25,
-    "b2b": 1489010.24,
-    "b2c": 224538.01,
-    "b2bOrders": 696,
-    "b2cOrders": 3018,
-    "prevTotal": 583384.88,
-    "prevB2B": 320038.52,
-    "prevB2C": 263346.36
+    "total": 1719292.49,
+    "b2b": 1494230.24,
+    "b2c": 225062.25,
+    "b2bOrders": 699,
+    "b2cOrders": 3026,
+    "prevTotal": 585578.3,
+    "prevB2B": 321788.52,
+    "prevB2C": 263789.78
   },
   "years": {
     "2023": 525698.07,
     "2024": 300154.03,
     "2025": 715608.78,
-    "2026": 1713548.25
+    "2026": 1719292.49
   },
   "monthly2026": [
     93164.0,
@@ -38,7 +38,7 @@
     109612.2,
     105587.68,
     134309.88,
-    10468.24
+    16212.48
   ],
   "monthly2025": [
     11625.86,
@@ -1181,9 +1181,14 @@
     {
       "name": "Teejater Events",
       "channel": "B2B",
-      "revenue": 44322.16,
-      "orders": 14,
+      "revenue": 47765.2,
+      "orders": 15,
       "orderList": [
+        {
+          "id": "302005",
+          "date": "2026-12-09",
+          "amount": 3443.04
+        },
         {
           "id": "301953",
           "date": "2026-11-02",
@@ -2308,9 +2313,14 @@
     {
       "name": "Teejater Events",
       "channel": "B2B",
-      "revenue": 33272.16,
-      "orders": 10,
+      "revenue": 36715.2,
+      "orders": 11,
       "orderList": [
+        {
+          "id": "302005",
+          "date": "2026-12-09",
+          "amount": 3443.04
+        },
         {
           "id": "301953",
           "date": "2026-11-02",
@@ -2482,8 +2492,8 @@
     {
       "name": "GOLD DRY Original Premix Vodka",
       "sku": "TRAYPREORIG12",
-      "units": 69119,
-      "revenue": 1259773.68
+      "units": 69350,
+      "revenue": 1263998.13
     },
     {
       "name": "Gold Dry Mindset Tray 6 Blikken - 500ml",
@@ -2506,26 +2516,26 @@
     {
       "name": "GOLD DRY Sky Premix Vodka",
       "sku": "TRAYPRESKY12",
-      "units": 15909,
-      "revenue": 292097.2
+      "units": 16127,
+      "revenue": 296076.86
     },
     {
-      "name": "GOLD DRY Original Premium Soda - Tray 12",
+      "name": "GOLD DRY Original Premium Soda",
       "sku": "TRAYORIG12",
-      "units": 19568,
-      "revenue": 257738.46
+      "units": 19572,
+      "revenue": 257806.45
     },
     {
       "name": "GOLD DRY Unite Premix Vodka",
       "sku": "TRAYPREUNITE",
-      "units": 13826,
-      "revenue": 253884.09
+      "units": 13828,
+      "revenue": 253927.6
     },
     {
       "name": "GOLD DRY Eclipse Premix Vodka",
       "sku": "TRAYPREECLIPSE",
-      "units": 8904,
-      "revenue": 165880.96
+      "units": 8905,
+      "revenue": 165905.19
     },
     {
       "name": "GOLD DRY Mindset Premix Vodka",
@@ -2544,8 +2554,8 @@
     {
       "name": "GOLD DRY Original Premix Vodka",
       "sku": "TRAYPREORIG12",
-      "units": 53196,
-      "revenue": 971310.15
+      "units": 53427,
+      "revenue": 975534.6
     },
     {
       "name": "Golden Prote\u00efne - Chocolate Toffee - (36 omdozen - 12 stuks per doos)",
@@ -2562,26 +2572,26 @@
     {
       "name": "GOLD DRY Unite Premix Vodka",
       "sku": "TRAYPREUNITE",
-      "units": 13826,
-      "revenue": 253884.09
+      "units": 13828,
+      "revenue": 253927.6
     },
     {
       "name": "GOLD DRY Sky Premix Vodka",
       "sku": "TRAYPRESKY12",
-      "units": 10123,
-      "revenue": 185721.66
+      "units": 10341,
+      "revenue": 189701.32
     },
     {
-      "name": "GOLD DRY Original Premium Soda - Tray 12",
+      "name": "GOLD DRY Original Premium Soda",
       "sku": "TRAYORIG12",
-      "units": 11981,
-      "revenue": 166869.6
+      "units": 11985,
+      "revenue": 166937.59
     },
     {
       "name": "GOLD DRY Eclipse Premix Vodka",
       "sku": "TRAYPREECLIPSE",
-      "units": 5789,
-      "revenue": 106650.26
+      "units": 5790,
+      "revenue": 106674.49
     },
     {
       "name": "GOLD DRY Eclipse Premium Soda",
