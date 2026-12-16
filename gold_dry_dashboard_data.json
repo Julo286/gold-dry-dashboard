@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-16T00:52:29.547539",
+  "lastUpdated": "2026-12-16T15:44:33.317033",
   "mtd": {
-    "total": 49037.81,
+    "total": 49134.79,
     "b2b": 45362.18,
-    "b2c": 3675.63,
+    "b2c": 3772.61,
     "b2bOrders": 27,
-    "b2cOrders": 48,
+    "b2cOrders": 50,
     "prevTotal": 74155.06,
     "prevB2B": 68818.33,
     "prevB2C": 5336.73
   },
   "ytd": {
-    "total": 1751825.98,
+    "total": 1751922.96,
     "b2b": 1524734.58,
-    "b2c": 227091.4,
+    "b2c": 227188.38,
     "b2bOrders": 716,
-    "b2cOrders": 3050,
+    "b2cOrders": 3052,
     "prevTotal": 607584.38,
     "prevB2B": 341589.41,
     "prevB2C": 265994.97
@@ -24,7 +24,7 @@
     "2023": 525698.07,
     "2024": 300154.03,
     "2025": 715608.78,
-    "2026": 1751825.98
+    "2026": 1751922.96
   },
   "monthly2026": [
     93164.0,
@@ -38,7 +38,7 @@
     109612.2,
     105587.68,
     134018.04,
-    49037.81
+    49134.79
   ],
   "monthly2025": [
     11625.86,
@@ -2560,10 +2560,10 @@
       "revenue": 296766.51
     },
     {
-      "name": "GOLD DRY Original Premium Soda - Tray 12",
+      "name": "GOLD DRY Original Premium Soda",
       "sku": "TRAYORIG12",
-      "units": 20104,
-      "revenue": 265193.77
+      "units": 20105,
+      "revenue": 265212.11
     },
     {
       "name": "GOLD DRY Unite Premix Vodka",
@@ -2584,10 +2584,10 @@
       "revenue": 133520.82
     },
     {
-      "name": "GOLD DRY Eclipse Premium Soda - Tray 12",
+      "name": "GOLD DRY Eclipse Premium Soda",
       "sku": "TRAYECLIPSE",
-      "units": 9037,
-      "revenue": 128073.43
+      "units": 9038,
+      "revenue": 128091.77
     }
   ],
   "topProductsYTD": [
@@ -2622,10 +2622,10 @@
       "revenue": 190390.97
     },
     {
-      "name": "GOLD DRY Original Premium Soda - Tray 12",
+      "name": "GOLD DRY Original Premium Soda",
       "sku": "TRAYORIG12",
-      "units": 12517,
-      "revenue": 174324.91
+      "units": 12518,
+      "revenue": 174343.25
     },
     {
       "name": "GOLD DRY Eclipse Premix Vodka - Tray 12",
@@ -2634,16 +2634,16 @@
       "revenue": 106953.52
     },
     {
-      "name": "GOLD DRY Eclipse Premium Soda - Tray 12",
+      "name": "GOLD DRY Eclipse Premium Soda",
       "sku": "TRAYECLIPSE",
-      "units": 6976,
-      "revenue": 97808.84
+      "units": 6977,
+      "revenue": 97827.18
     },
     {
-      "name": "GOLD DRY Unite Premium Soda - Tray 12",
+      "name": "GOLD DRY Unite Premium Soda",
       "sku": "TRAYUNITE",
-      "units": 5975,
-      "revenue": 83991.65
+      "units": 5976,
+      "revenue": 84009.99
     },
     {
       "name": "GOLD DRY Mindset Premium Soda - Tray 12",
