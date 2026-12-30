@@ -1,30 +1,30 @@
 {
-  "lastUpdated": "2026-12-29T13:15:17.867030",
+  "lastUpdated": "2026-12-30T12:29:09.656328",
   "mtd": {
-    "total": 85863.09,
+    "total": 86424.39,
     "b2b": 74999.76,
-    "b2c": 10863.33,
+    "b2c": 11424.63,
     "b2bOrders": 42,
-    "b2cOrders": 147,
-    "prevTotal": 172150.5,
-    "prevB2B": 156901.53,
-    "prevB2C": 15248.97
+    "b2cOrders": 158,
+    "prevTotal": 172783.94,
+    "prevB2B": 157234.53,
+    "prevB2C": 15549.41
   },
   "ytd": {
-    "total": 1788651.26,
+    "total": 1789212.56,
     "b2b": 1554372.16,
-    "b2c": 234279.1,
+    "b2c": 234840.4,
     "b2bOrders": 731,
-    "b2cOrders": 3149,
-    "prevTotal": 705579.82,
-    "prevB2B": 429672.61,
-    "prevB2C": 275907.21
+    "b2cOrders": 3160,
+    "prevTotal": 706213.26,
+    "prevB2B": 430005.61,
+    "prevB2C": 276207.65
   },
   "years": {
     "2023": 525698.07,
     "2024": 300154.03,
     "2025": 715608.78,
-    "2026": 1788651.26
+    "2026": 1789212.56
   },
   "monthly2026": [
     93164.0,
@@ -38,7 +38,7 @@
     109612.2,
     105587.68,
     134018.04,
-    85863.09
+    86424.39
   ],
   "monthly2025": [
     11625.86,
@@ -2592,8 +2592,8 @@
     {
       "name": "GOLD DRY Original Premix Vodka",
       "sku": "TRAYPREORIG12",
-      "units": 72408,
-      "revenue": 1319882.89
+      "units": 72414,
+      "revenue": 1320015.89
     },
     {
       "name": "Gold Dry Mindset Tray 6 Blikken - 500ml",
@@ -2616,8 +2616,8 @@
     {
       "name": "GOLD DRY Sky Premix Vodka",
       "sku": "TRAYPRESKY12",
-      "units": 16221,
-      "revenue": 297900.04
+      "units": 16225,
+      "revenue": 297989.53
     },
     {
       "name": "GOLD DRY Original Premium Soda",
@@ -2628,34 +2628,34 @@
     {
       "name": "GOLD DRY Unite Premix Vodka",
       "sku": "TRAYPREUNITE",
-      "units": 14165,
-      "revenue": 260185.91
+      "units": 14166,
+      "revenue": 260210.14
     },
     {
       "name": "GOLD DRY Eclipse Premix Vodka",
       "sku": "TRAYPREECLIPSE",
-      "units": 8945,
-      "revenue": 166679.13
+      "units": 8947,
+      "revenue": 166722.64
     },
     {
       "name": "GOLD DRY Mindset Premix Vodka",
       "sku": "TRAYPREMIND12",
-      "units": 7163,
-      "revenue": 133832.81
+      "units": 7164,
+      "revenue": 133857.04
     },
     {
       "name": "GOLD DRY Eclipse Premium Soda",
       "sku": "TRAYECLIPSE",
-      "units": 9262,
-      "revenue": 131239.16
+      "units": 9263,
+      "revenue": 131257.5
     }
   ],
   "topProductsYTD": [
     {
       "name": "GOLD DRY Original Premix Vodka",
       "sku": "TRAYPREORIG12",
-      "units": 56485,
-      "revenue": 1031419.36
+      "units": 56491,
+      "revenue": 1031552.36
     },
     {
       "name": "Golden Prote\u00efne - Chocolate Toffee - (36 omdozen - 12 stuks per doos)",
@@ -2672,14 +2672,14 @@
     {
       "name": "GOLD DRY Unite Premix Vodka",
       "sku": "TRAYPREUNITE",
-      "units": 14165,
-      "revenue": 260185.91
+      "units": 14166,
+      "revenue": 260210.14
     },
     {
       "name": "GOLD DRY Sky Premix Vodka",
       "sku": "TRAYPRESKY12",
-      "units": 10435,
-      "revenue": 191524.5
+      "units": 10439,
+      "revenue": 191613.99
     },
     {
       "name": "GOLD DRY Original Premium Soda",
@@ -2690,20 +2690,20 @@
     {
       "name": "GOLD DRY Eclipse Premix Vodka",
       "sku": "TRAYPREECLIPSE",
-      "units": 5830,
-      "revenue": 107448.43
+      "units": 5832,
+      "revenue": 107491.94
     },
     {
       "name": "GOLD DRY Eclipse Premium Soda",
       "sku": "TRAYECLIPSE",
-      "units": 7201,
-      "revenue": 100974.57
+      "units": 7202,
+      "revenue": 100992.91
     },
     {
       "name": "GOLD DRY Unite Premium Soda",
       "sku": "TRAYUNITE",
-      "units": 5998,
-      "revenue": 84352.0
+      "units": 5999,
+      "revenue": 84370.34
     },
     {
       "name": "GOLD DRY Mindset Premium Soda - Tray 12",
